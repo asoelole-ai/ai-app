@@ -1,0 +1,6 @@
+{
+  "name": "TikTok Boost",
+  "description": "Layanan Order Boost Views, Likes, dan Followers TikTok dengan Saldo Gratis Rp 50.000",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
